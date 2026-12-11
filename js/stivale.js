@@ -338,7 +338,7 @@ function hurtEnemy(e, dmg, by) {
     e.st = 'dead'; e.t = 0; e.vy = -300;
     if (e.mirage) { if (by && by.score !== undefined) by.score += 50; spark(e.x, e.y - 70, '#bff4ff', 12); pop(e.x, e.y - 130, 'ERA UN MIRAGGIO!', '#bff4ff'); Audio.sfx('boing'); return; }
     const pts = { bruto: 800, uff: 500, drone: 400, robo: 150 }[e.type] || 200;
-    if (by && by.score !== undefined) { by.score += pts; by.kills++; }
+    if (by && by.score !== undefined) { by.score += pts; by.kills++; window.b3pzChallenge?.(); }
     if (e.type === 'drone') boom(e.x, e.y - 20, 0.8); else if (e.type === 'robo') { spark(e.x, e.y - 50, '#c8d2dc', 12); } else spark(e.x, e.y - 80, '#ffcf8a', 10);
     if (e.type !== 'drone') S.fx.push({ k: 'smoke', x: e.x, y: e.y, t: 0 });
     Audio.sfx(e.type === 'fante' ? 'ko' : 'break');

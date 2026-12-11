@@ -17,6 +17,7 @@
 /* salvataggi e opzioni separati dagli altri due giochi */
 (function () { try { const ls = window.localStorage, P = 'stivale:'; const store = { getItem: (k) => ls.getItem(P + k), setItem: (k, v) => ls.setItem(P + k, v), removeItem: (k) => ls.removeItem(P + k), key: (i) => ls.key(i), get length() { return ls.length; }, clear: () => {} }; Object.defineProperty(window, 'localStorage', { value: store, configurable: true }); } catch (e) {} })();
 </script>
+<script src="b3pz-challenge.js" data-game="Stivale" data-challenge="Elimina 10 nemici" data-goal="10"></script>
 </head>
 <body>
 <main>
